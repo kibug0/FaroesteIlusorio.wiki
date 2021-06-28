@@ -1,5 +1,8 @@
-# Welcome to the FaroesteIlusorio wiki! tudo começou quando um mlk muito louco comeu isopor
+# **Welcome to the FaroesteIlusorio wiki! tudo começou quando um mlk muito louco comeu isopor**
 
-## eu gostaSA
-### hiyouken
-raito
+## _eu gostaSA_
+### `hiyouken`
+> raito
+> reitor
+***
+
